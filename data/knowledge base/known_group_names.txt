@@ -1,0 +1,158 @@
+# these are all the known group names found in the MITRE ATT&CK dataset online, December 2023.
+# this can be used to train a model to recognize known hacker groups!(as Identities for example).
+ALLANITE
+APT33
+APT38
+#Dragonfly
+FIN6
+FIN7
+#GOLD SOUTHFIELD
+#HEXANE
+Lazarus Group
+#OilRig
+Sandworm Team
+TEMP.Veles
+#Wizard Spider
+APT-C-36
+APT1
+APT12
+APT16
+APT17
+APT18
+APT19
+APT28
+APT29
+APT3
+APT30
+APT32
+APT33
+APT37
+APT38
+APT39
+APT41
+Ajax Security Team
+Andariel
+Aoqin Dragon
+Aquatic Panda
+Axiom
+BITTER
+BRONZE BUTLER
+BackdoorDiplomacy
+BlackOasis
+#BlackTech
+Blue Mockingbird
+CURIUM
+Carbanak
+#Chimera
+Cleaver
+Cobalt Group
+Confucius
+CopyKittens
+Dark Caracal
+DarkHydrus
+DarkVishnya
+#Darkhotel
+#Deep Panda
+DragonOK
+#Dragonfly
+#EXOTIC LILY
+Earth Lusca
+Elderwood
+Ember Bear
+#Equation
+Evilnum
+FIN10
+FIN13
+FIN4
+FIN5
+FIN6
+FIN7
+FIN8
+#Ferocious Kitten
+#Fox Kitten
+#GALLIUM
+GCMAN
+#GOLD SOUTHFIELD
+Gallmaker
+Gamaredon Group
+Gorgon Group
+#Group5
+HAFNIUM
+Higaisa
+#Inception
+IndigoZebra
+Indrik Spider
+Ke3chang
+Kimsuky
+LAPSUS$
+Lazarus Group
+LazyScripter
+Leafminer
+Leviathan
+Lotus Blossom
+LuminousMoth
+#Machete
+Magic Hound
+Metador
+Moafee
+Mofang
+#Molerats
+Moses Staff
+MoustachedBouncer
+MuddyWater
+Mustang Panda
+#NEODYMIUM
+Naikon
+Nomadic Octopus
+Orangeworm
+#PLATINUM
+#POLONIUM
+#PROMETHIUM
+#Patchwork
+PittyTiger
+Poseidon Group
+Putter Panda
+#RTM
+Rancor
+Rocke
+Scarlet Mimic
+Scattered Spider
+SideCopy
+Sidewinder
+#Silence
+Silent Librarian
+SilverTerrier
+Sowbug
+Stealth Falcon
+Strider
+Suckfly
+TA2541
+TA459
+TA505
+TA551
+TEMP.Veles
+TeamTNT
+The White Company
+Threat Group-1314
+Threat Group-3390
+Thrip
+Tonto Team
+Transparent Tribe
+Tropic Trooper
+Turla
+Volatile Cedar
+Volt Typhoon
+#WIRTE
+Whitefly
+Windigo
+Windshift
+Winnti Group
+Wizard Spider
+#ZIRCONIUM
+admin@338
+menuPass
+APT28
+Bouncing Golf
+WindshiftS
+
+

@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: cti-dath
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+  jackson:
+    generator:
+      escape-non-ascii: false
+
+server:
+  port: 8081
+  address: 0.0.0.0
+
+opencti:
+  taxii:
+    base-url: http://localhost
+    collection-id: 2f3c4c6b-xxxx-xxxx-xxxx-xxxxxxxx
+    token: ${OPENCTI_API_TOKEN}

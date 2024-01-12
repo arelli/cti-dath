@@ -1,0 +1,12 @@
+target_storage.data_format.type: FILESYSTEM_HTML
+target_storage.visited_page_limit: 1000000
+
+link_storage.link_strategy.use_scope: true
+link_storage.link_strategy.outlinks: true
+link_storage.scheduler.host_min_access_interval: 1000
+
+crawler_manager.downloader.torproxy: http://torproxy:8118
+crawler_manager.downloader.torproxy.max_retry_count: 3
+crawler_manager.downloader.torproxy.socket_timeout: 500000
+crawler_manager.downloader.torproxy.connection_timeout: 500000
+crawler_manager.downloader.torproxy.connection_request_timeout: 500000

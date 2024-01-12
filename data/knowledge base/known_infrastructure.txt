@@ -1,0 +1,29 @@
+# everything that can be a reference to infrastructure a cyber threat actor can use.
+dropbox
+rack
+server
+computer
+pc
+laptop
+router
+network
+wi-fi
+wi fi
+firewall
+PLC
+hard drive
+hdd
+ssd
+backup server
+NAS
+tablet
+phone
+smartphone
+macbook
+workstation
+mainframe
+antenna
+raspberry
+raspi
+
+

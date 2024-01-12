@@ -1,0 +1,63 @@
+version: '2'
+services:
+  ache:
+    image: vidanyu/ache:master
+    command: startServer -d /data -c /config/  # only start ache in server mode! No crawls! Access localhost:8080 to start one manually.
+    ports:
+    - "8081:8080"
+    volumes:
+    - ./data-ache/:/data  # the folder "data-ache" MUST be present alongside this docker-compose file
+    - ./:/config  # the parent directory of the docker compose file, must contain the ache.yml config file.
+    links:
+    - elasticsearch
+    networks:
+      - ctidath  # custom network, need for DHCP to resolve container names 
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.12.0  # changed to latest version!
+    environment:
+      - discovery.type=single-node  
+      - cluster.name=docker-cluster
+      - bootstrap.memory_lock=true
+      - xpack.security.enabled=false  # define the lack of security features on the elastic installation
+    restart: always
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+# For some reason, this shared volume prevents the docker-compose to run on my Debian test server... On Win11 wsl it runs fine.
+#    volumes:
+#      - ./data-elastic:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"
+    networks:
+      - ctidath
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.12.0  # changed to latest version(to be compatible with elastic)!
+    environment: 
+      - XPACK_SECURITY_ENABLED=false  # by default, ACHE doesn't support XPACK security, unfortunately.
+    ports:
+      - "5601:5601"
+    networks:
+      - ctidath  # custom network, need for DHCP to resolve container names
+  torproxy:
+    image: dperson/torproxy
+    environment:
+      - PASSWORD=${TOR_PROXY_PASSWORD:-changeme}
+    ports:
+      - "8118:8118"
+      - "9051:9051"
+    networks:
+      - ctidath
+  opentaxii:
+    image: rellinit/simple_opentaxii2_server:latest
+    ports:
+    - "9000:9000"
+    networks:
+      - ctidath
+
+networks:
+  ctidath:
+    driver: bridge

@@ -1,0 +1,35 @@
+#
+# Example of configuration for running a Focused Crawl
+#
+
+# Configure ELASTICSEARCH and FILES data formats
+target_storage.data_formats:
+  - ELASTICSEARCH
+target_storage.data_format.elasticsearch.rest.hosts:
+  - http://elasticsearch:9200
+
+# Enables "scope" to only crawl pages that belong to domains of seed URLs. It does not visit "external" urls.
+link_storage.link_strategy.use_scope: true
+
+# Select URLs from all domains during link selection phase,
+link_storage.link_selector: MaximizeWebsitesLinkSelector
+
+# Configure the minimum time interval (in milliseconds) to wait between requests
+# to the same host to avoid overloading servers. If you are crawling your own
+# website, you can decrease this value to speed up the crawl.
+link_storage.scheduler.host_min_access_interval: 1000
+
+# the maximum number of pages to be visited, per crawl.
+wtarget_storage.visited_page_limit: 10000
+
+# Enables discovery of links using the Sitemaps protocol
+link_storage.download_sitemap_xml: true
+
+# Configure the User-Agent of the crawler
+crawler_manager.downloader.user_agent.name: ACHE
+crawler_manager.downloader.user_agent.url: https://github.com/ViDA-NYU/ache
+
+# configure the cookies for the BreachForums login
+crawler_manager.downloader.cookies:
+  - domain: breachforums.st
+    cookie: __ddg1_=TYFf1bfqrUr5mBoEukfW; mybb[lastvisit]=1741762080; mybb[lastactive]=1741765601; loginattempts=1; mybbuser=110131_zz1hmitCBIiYBRYuFCTvN1CbfXJIroKL9ChItOVkfbBhSI5Cfx; mybb[announcements]=0; sid=a7a4de2e4427ace1a416c9d187efa96c; __ddg9_=216.128.25.202; __ddg10_=1742295398; __ddg8_=HMyfRzt2CKZ5JKCD;
